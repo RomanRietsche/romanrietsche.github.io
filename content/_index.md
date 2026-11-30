@@ -36,7 +36,7 @@ sections:
       #   Leave `date_end` empty if it's your current employer.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
-        - title: Professor
+        - title: Research Professor for Information Systems and AI
           company: Bern University of Applied Sciences
           company_url: ''
           company_logo: bfh_2

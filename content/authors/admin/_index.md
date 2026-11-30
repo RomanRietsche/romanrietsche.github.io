@@ -20,7 +20,7 @@ organizations:
     url: https://www.bfh.ch/de/ueber-die-bfh/personen/sc5jhgjsakhz/
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research interests include AI in Education, Human-centered Re- and Upskilling Digital Interventions.
+bio: Research Professor for Information Systems and AI at Bern University of Applied Sciences and head of the HAIS Lab. My research covers AI-based learning systems, digital interventions for behavior change, and re- and upskilling in organizations.
 
 # Interests to show in About widget
 interests:
@@ -36,7 +36,7 @@ education:
   courses:
     - course: Dr. oec. HSG
       institution: University of St. Gallen
-      year: 2022
+      year: 2020
 
 
 # Social/Academic Networking

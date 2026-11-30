@@ -98,6 +98,8 @@ Denken Sie Schritt für Schritt, um die richtige Antwort zu finden. Führen Sie 
 
 # Arzt Bericht
 
+*Synthetisches Beispiel, kein echter Patientenbericht.*
+
 Befund:
 
 Eine CT-Abdomen Voraufnahme auswärts vom 14.08.2011 sowie ein CT-Thorax mit Oberbauch-Voraufnahme vom 03.09.2011 liegen zum Vergleich vor. Regelrechte Kontrastierung des Leberparenchyms mit Abgrenzung einer angiographisch unscharf begrenzten fokalen Minderverfettung in den Lebersegmenten VII und VIII. Kleinste dysontogenetische Leberzysten im Segment VIII, max. Durchmesser 3mm. Insgesamt deutliche Lebersteatose. Status nach Splenektomie mit regelrechter Darstellung der Milzloge. Pankreas homogen kontrastiert mit Nachweis einer umschriebenen kleinzystischen Veränderung im Corpusbereich, Maximaldurchmesser 12 mm, unverändert im Vergleich zu den Voruntersuchungen vom August und September 2011, DD kleine Pseudozysten. 

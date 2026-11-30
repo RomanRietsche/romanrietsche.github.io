@@ -4,7 +4,7 @@ title: 'A Pedagogical Perspective on Big Data and Learning Analytics: A Conceptu
 authors:
 - Sabine Seufert
 - Christoph Meier
-- Matthias Soellner
+- Matthias Söllner
 - Roman Rietsche
 date: '2019-01-01'
 publishDate: '2025-01-21T14:54:44.210591Z'

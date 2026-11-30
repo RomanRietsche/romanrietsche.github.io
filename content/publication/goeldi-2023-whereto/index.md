@@ -2,7 +2,7 @@
 title: 'WHERETO FOR AUTOMATED COACHING CONVERSATION: STRUCTURED INTERVENTION OR ADAPTIVE
   GENERATION?'
 authors:
-- Andreas Goeldi
+- Andreas Göldi
 - Roman Rietsche
 date: '2023-01-01'
 publishDate: '2025-01-21T14:54:44.002584Z'

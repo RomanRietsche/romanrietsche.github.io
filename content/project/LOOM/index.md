@@ -36,4 +36,4 @@ The findings show that effective AI support in education requires personalizatio
 
 ## Team and Funding
 
-The project was led by Prof. Dr. Roman Rietsche (BFH) and Prof. Dr. Konstantin Bauman (Temple University) as co-first authors, in collaboration with Prof. Dr. Matthias Soellner (University of Kassel) and Prof. Dr. Jan Marco Leimeister (University of St. Gallen / University of Kassel). The research was funded by the University of St. Gallen.
+The project was led by Prof. Dr. Roman Rietsche (BFH) and Prof. Dr. Konstantin Bauman (Temple University) as co-first authors, in collaboration with Prof. Dr. Matthias Söllner (University of Kassel) and Prof. Dr. Jan Marco Leimeister (University of St. Gallen / University of Kassel). The research was funded by the University of St. Gallen.

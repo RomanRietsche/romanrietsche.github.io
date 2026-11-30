@@ -6,7 +6,7 @@ authors:
 - Samuel Bosch
 - Léa Steinacker
 - Miriam Meckel
-- Jan-Marco Leimeister
+- Jan Marco Leimeister
 date: '2022-01-01'
 publishDate: '2025-01-21T14:54:44.164173Z'
 publication_types:
