@@ -11,7 +11,7 @@ authors:
 date: '2023-01-01'
 publishDate: '2025-01-21T14:54:44.243004Z'
 publication_types:
-- chapter
+- paper-conference
 publication: '*Proceedings of the Empirical Methods in Natural Language Processing
   (EMNLP) Conference*'
 doi: 10.48550/arXiv.2311.03311

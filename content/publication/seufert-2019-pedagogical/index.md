@@ -12,6 +12,5 @@ publication_types:
 - article-journal
 publication: '*Technology, Knowledge and Learning*'
 doi: 10.1007/s10758-019-09399-5
-tags:
-- Rietsche
+tags: []
 ---

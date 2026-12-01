@@ -10,7 +10,7 @@ authors:
 date: '2020-01-01'
 publishDate: '2025-01-21T14:54:44.042201Z'
 publication_types:
-- chapter
+- paper-conference
 publication: '*Proceedings of the 53rd Hawaii International Conference on System Sciences*'
 doi: 10.24251/HICSS.2020.303
 ---

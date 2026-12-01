@@ -11,7 +11,7 @@ authors:
 date: '2022-01-01'
 publishDate: '2025-01-21T14:54:44.177825Z'
 publication_types:
-- chapter
+- paper-conference
 publication: '*Proceedings of the 17th Internationale Tagung Wirtschaftsinformatik
   (WI)*'
 tags:

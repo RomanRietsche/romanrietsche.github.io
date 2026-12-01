@@ -9,7 +9,7 @@ authors:
 date: '2017-01-01'
 publishDate: '2025-01-21T14:54:44.108359Z'
 publication_types:
-- chapter
+- paper-conference
 publication: '*Proceedings of the International Conference on Wirtschaftsinformatik
   (WI)*'
 abstract: "Feedback is one of the most influential factor when it comes to learning\
@@ -30,7 +30,6 @@ tags:
 - higher-education
 - IT-based peer assessment
 - large-scale class
-- Rietsche
 - Technology-Mediated Learning
 projects:
 - LOOM

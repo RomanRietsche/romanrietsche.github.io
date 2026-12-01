@@ -7,9 +7,8 @@ authors:
 date: '2023-01-01'
 publishDate: '2025-01-21T14:54:44.002584Z'
 publication_types:
-- chapter
-publication: '*In Proceedings of the 32th European Conference on Information Systems
-  (ECIS)*'
+- paper-conference
+publication: '*Proceedings of the 31st European Conference on Information Systems (ECIS), Research-in-Progress Papers*'
 abstract: In an age of life-long learning, it is important that adult learners can
   effectively use their motivation and resources to reach their learning goals. In
   conversation, coaches can intervene to promote learning goal attainment by using

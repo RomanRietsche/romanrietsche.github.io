@@ -8,9 +8,9 @@ authors:
 date: '2022-01-01'
 publishDate: '2025-01-21T14:54:44.157187Z'
 publication_types:
-- chapter
+- paper-conference
 publication: '*Proceedings of the Language Resources and Evaluation Conference*'
-doi: June
+doi: 10.63317/2fc5sgjvcntm
 abstract: Peer feedback in online education becomes increasingly important to meet
   the demand for feedback in large scale classes, such as e.g. Massive Open Online
   Courses (MOOCs). However, students are often not experts in how to write helpful

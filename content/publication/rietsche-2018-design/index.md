@@ -12,10 +12,7 @@ publication_types:
 - paper-conference
 publication: '*Proceedings of the International Conference on Information Systems
   (ICIS)*'
-tags:
-- Feedback_all
-- Higher_order_thinking_skills
-- Rietsche
+tags: []
 projects:
 - LOOM
 ---

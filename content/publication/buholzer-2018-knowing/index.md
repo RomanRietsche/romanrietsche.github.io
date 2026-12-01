@@ -8,7 +8,7 @@ authors:
 date: '2018-01-01'
 publishDate: '2025-01-21T14:54:43.989458Z'
 publication_types:
-- chapter
+- paper-conference
 publication: '*Proceedings of the Multikonferenz Wirtschaftsinformatik (MKWI)*'
 abstract: "MOOCs attract learners from various cultural backgrounds with differing\
   \ educational beliefs and learning preferences. Research has long acknowledged that\
@@ -26,10 +26,8 @@ abstract: "MOOCs attract learners from various cultural backgrounds with differi
 tags:
 - culture sensitive peer assessment procedure
 - Design science research
-- Higher_order_thinking_skills
-- Hofstede?s cultural dimension theory
+- Hofstede's cultural dimension theory
 - Massive Open Online Courses
-- Rietsche
 projects:
 - LOOM
 ---
