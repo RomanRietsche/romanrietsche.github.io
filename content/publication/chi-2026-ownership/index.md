@@ -30,4 +30,6 @@ abstract: 'AI systems are now deployed at scale to author personal goals on user
   output quality in identity-relevant, behavior-dependent tasks can silently degrade
   human Ownership and widen inequity. Authorship preservation is an ethical requirement
   for AI tools deployed in self-regulatory and wellbeing contexts.'
+projects:
+- digital_coach
 ---

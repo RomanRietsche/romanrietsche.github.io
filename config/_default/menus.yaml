@@ -10,7 +10,7 @@ main:
   - name: Projects
     url: '#projects'
     weight: 20
-  - name: Talks/Events
+  - name: Talks & Workshops
     url: '#talks'
     weight: 30
   - name: Research Methods
