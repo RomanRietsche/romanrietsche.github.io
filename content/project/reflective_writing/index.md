@@ -1,6 +1,6 @@
 ---
 title: "Reflective Writing for Personal Development: Leveraging AI for Scalable Learning"
-summary: Developing an AI-powered conversational reflection guide and journey dashboard that scales personalized reflective writing feedback to thousands of learners, funded by Innosuisse with a consortium of seven Swiss institutions.
+summary: Developed an AI-powered conversational reflection guide and journey dashboard to scale personalized reflective writing feedback to thousands of learners, funded by Innosuisse with a consortium of seven Swiss institutions.
 tags:
   - Digital Interventions
 date: '2026-01-01'
@@ -24,16 +24,16 @@ Reflective writing is a key pedagogical method for developing metacognition, sel
 
 ## Approach and Methods
 
-The project develops two complementary AI-powered innovations integrated into the product of the implementation partner Rflect AG. The first is a conversational reflection guide that provides step-by-step, dialog-based feedback on students' reflective writing. The guide incorporates cognitive and motivational parameters from each learner to provide dynamically tailored support, using techniques such as chain-of-thought prompting, chain-of-abstraction, and self-reflection. The second innovation is a Reflective Journey Dashboard that visualizes each student's reflection development over time, while giving educators aggregated views of competence development across an entire class. Both innovations are being tested with implementation partners across seven Swiss higher education institutions including ZHDK, ZHAW, FHNW, HWZ, and ETH.
+The project developed two complementary AI-powered innovations integrated into the product of the implementation partner Rflect AG. The first is a conversational reflection guide that provides step-by-step, dialog-based feedback on students' reflective writing. The guide incorporates cognitive and motivational parameters from each learner to provide dynamically tailored support, using techniques such as chain-of-thought prompting, chain-of-abstraction, and self-reflection. The second innovation is a Reflective Journey Dashboard that visualizes each student's reflection development over time, while giving educators aggregated views of competence development across an entire class. Both innovations were tested with implementation partners across seven Swiss higher education institutions including ZHDK, ZHAW, FHNW, HWZ, and ETH.
 
 ## Key Findings
 
-The project is ongoing. Results from the field evaluations across partner institutions are expected by mid-2026.
+The project ran until May 2026. Results from the field evaluations are reported in the publications listed below.
 
 ## Implications
 
-The project addresses a fundamental tension in higher education: the pedagogical value of reflective writing is well established, but its implementation at scale remains impractical without technological support. By combining AI-driven conversational guidance with learning analytics dashboards, the project aims to create a model for scaling personalized pedagogical interventions that were previously limited to small-group settings. The approach is designed to be transferable to any educational context where structured reflection is used for competence development.
+The project addresses a fundamental tension in higher education: the pedagogical value of reflective writing is well established, but its implementation at scale remains impractical without technological support. By combining AI-driven conversational guidance with learning analytics dashboards, the project aimed to create a model for scaling personalized pedagogical interventions that were previously limited to small-group settings. The approach is designed to be transferable to any educational context where structured reflection is used for competence development.
 
 ## Team and Funding
 
-The project is led by Prof. Dr. Roman Rietsche (BFH, Institute for Digital Technology Management) with Thiemo Wambsganss (BFH) and Anna Jasinenko (University of St. Gallen) as research partners. Rflect AG serves as the primary implementation partner. The project is funded by Innosuisse (project number 114.545 IP-ICT, August 2024 to May 2026).
+The project was led by Prof. Dr. Roman Rietsche (BFH, Institute for Digital Technology Management) with Thiemo Wambsganss (BFH) and Anna Jasinenko (University of St. Gallen) as research partners. Rflect AG served as the primary implementation partner. The project was funded by Innosuisse (project number 114.545 IP-ICT, August 2024 to May 2026).

@@ -7,7 +7,7 @@ summary: 'Grundlagen der Prompt Techniken'
 
 # Talk start and end times.
 #   End time can optionally be hidden by prefixing the line with `#`.
-#date: '2024-11-13'
+date: '2025-01-01' # year known, exact day unknown
 #date_end: '2030-06-01T15:00:00Z'
 
 # Schedule page publish date (NOT talk date).
@@ -86,7 +86,7 @@ https://tiktokenizer.vercel.app
 
 ```
 
-Entwickeln Sie eine Reihe von Multiple-Choice-Fragen, um das Verständnis von „Prompt Engineering“ unter den Teilnehmern des GKV-Workshops zu bewerten. 
+Entwickeln Sie eine Reihe von Multiple-Choice-Fragen, um das Verständnis von „Prompt Engineering“ unter den Teilnehmern des GVZ-Workshops zu bewerten. 
 Denken Sie Schritt für Schritt, um die bestmöglichen Multiple-Choice-Fragen zu erstellen.
 
 # Aufgabe
@@ -391,7 +391,7 @@ Agarwal, R., Singh, A., Zhang, L. M., Bohnet, B., Chan, S., Anand, A., Abbas, Z.
 
 Brown, T. B., Mann, B., Ryder, N., Subbiah, M., Kaplan, J., Dhariwal, P., Neelakantan, A., Shyam, P., Sastry, G., Askell, A., Agarwal, S., Herbert-Voss, A., Krueger, G., Henighan, T., Child, R., Ramesh, A., Ziegler, D. M., Wu, J., Winter, C., Hesse, C., Chen, M., Sigler, E., Litwin, M., Gray, S., Chess, B., Clark, J., Berner, C., McCandlish, S., Radford, A., Sutskever, I., and Amodei, D. 2020. “Language Models Are Few-Shot Learners,” , May 28. (http://arxiv.org/pdf/2005.14165v4).
 
-Bsharat, S. M., Myrzakhan, A., and Shen, Z. 2023. Principled Instructions Are All You Need for Questioning LLaMA-1/2, GPT-3.5/4, [object Object]. (https://doi.org/10.48550/ARXIV.2312.16171).
+Bsharat, S. M., Myrzakhan, A., and Shen, Z. 2023. Principled Instructions Are All You Need for Questioning LLaMA-1/2, GPT-3.5/4. (https://doi.org/10.48550/ARXIV.2312.16171).
 
 Chia, Y. K., Chen, G., Tuan, L. A., Poria, S., and Bing, L. 2023. “Contrastive Chain-of-Thought Prompting,” arXiv, January 1. (https://doi.org/10.48550/arXiv.2311.09277).
 

@@ -77,9 +77,9 @@ I am a Research Professor for Information Systems and AI at Bern University of A
 
 My research follows three connected work streams: (1) developing effective information systems that embed artificial intelligence and large language models, (2) designing and measuring behavior change through digital interventions, and (3) evaluating the impact of digital technologies on organizations in the context of reskilling and upskilling.
 
-One of my key achievements is the LOOM feedback system, which has enhanced the educational experience of over 2,000 students across the United States, Germany, and Switzerland.
+One of my key achievements is the LOOM feedback system, used by over 2,000 students in the United States, Germany, and Switzerland, who together wrote 15,000 pieces of feedback.
 
-I led the Swiss Circular Economy of Skills and Competences (SCESC) project (2022-2025), funded by a 6 million Swiss franc grant from Innosuisse. This project united a multidisciplinary team with researchers from EHB, EPFL, HSG-IWP, HSG-IWI, UZH and ZHAW and the implementation partner X28.
+I led the Innosuisse flagship project Swiss Circular Economy of Skills and Competences (SCESC, 2022 to 2025), with a total budget of about CHF 6.6 million including in-kind contributions from the implementation partners. The project united researchers from EHB, EPFL, HSG-IWP, HSG-IWI, UZH and ZHAW with the implementation partner X28 and received the HSG Impact Award 2026.
 
 Collaborations with industry, particularly in digital re-skilling and up-skilling, include partnerships with Siemens AG, Volkswagen AG, and Stiftung Brändi.
 

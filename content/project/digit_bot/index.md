@@ -36,4 +36,4 @@ The results suggest that a one-size-fits-all approach to AI personalization in a
 
 ## Team and Funding
 
-The project was conducted at the Bern University of Applied Sciences (BFH), Institute for Digital Technology Management, led by Prof. Dr. Roman Rietsche. The project was funded through BFH's Humane Digital Transformation strategic thematic field.
+The project was conducted at the Bern University of Applied Sciences (BFH), Institute for Digital Technology Management, led by Prof. Dr. Roman Rietsche. The project was funded by BeLEARN.

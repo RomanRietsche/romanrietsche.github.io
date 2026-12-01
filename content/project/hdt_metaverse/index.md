@@ -35,4 +35,4 @@ For privacy-sensitive applications such as healthcare consultations, counseling,
 
 ## Team and Funding
 
-The project was conducted at the Bern University of Applied Sciences (BFH), Institute for Digital Technology Management, led by Prof. Dr. Roman Rietsche. The research was part of the HDT research program at BFH.
+The project was conducted at the Bern University of Applied Sciences (BFH), Institute for Digital Technology Management, led by Prof. Dr. Roman Rietsche. The research was funded by the 2025 BFH seed-funding project "Safeguarding Youth in the Metaverse: Investigating the Bystander Effect in Socially Delicate Situations" (strategic theme Humane Digital Transformation, January to December 2025).
