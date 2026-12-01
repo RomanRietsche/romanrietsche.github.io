@@ -2,12 +2,12 @@
 title: 'Workshop AI in Research'
 type: event
 location: 'Bern University of Applied Sciences'
-summary: 'How to use generative AI in reasearch'
+summary: 'How to use generative AI in research'
 #abstract: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellusac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum. Sed ac faucibus dolor, scelerisque sollicitudin nisi. Cras purus urna, suscipit quis sapien eu, pulvinar tempor diam.'
 
 # Talk start and end times.
 #   End time can optionally be hidden by prefixing the line with `#`.
-#date: '2024-11-13'
+date: '2025-01-01' # year known, exact day unknown
 #date_end: '2030-06-01T15:00:00Z'
 
 # Schedule page publish date (NOT talk date).

@@ -1,6 +1,6 @@
 ---
 title: Learning Objective and Outcome Manager (LOOM)
-summary: Developed and evaluated a human-AI collaboration system that uses adaptive text feature recommendations to improve the quality of peer feedback in large-scale university courses, tested with 490 students across three institutions.
+summary: Developed and evaluated a human-AI collaboration system that uses adaptive text feature recommendations to improve the quality of peer feedback in large-scale university courses, used by over 2,000 students who wrote 15,000 pieces of feedback.
 tags:
   - AI and LLM Systems
 date: '2016-06-01'

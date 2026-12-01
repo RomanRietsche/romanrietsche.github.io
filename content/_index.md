@@ -53,34 +53,42 @@ sections:
                 * AI tools for digital onboarding, adaptive feedback, and reflective writing
                 * Design and evaluation of human-centered learning systems
                         
-        - title: External Lecturer
+        - title: Lecturer
           company: University of St. Gallen 
           company_url: ''
           company_logo: hsg
-          date_start: '2020-09-01'
+          date_start: '2021-02-01'
           date_end: ''
           description: Teaching courses in Master of Business Innovation, Master in Computer Science and Executive Education    
+
+        - title: Research Group Leader and Postdoctoral Fellow
+          company: Prof. Dr. Jan Marco Leimeister, Institute of Information Systems, University of St. Gallen 
+          company_url: ''
+          company_logo: hsg
+          date_start: '2020-05-01'
+          date_end: '2023-09-30'
+          description:
 
         - title: 'Research visit'
           company: Cambridge Assessment and Department of Computer Science and Technology - University of Cambridge
           company_logo: cam
           date_start: '2019-06-01'
           date_end: '2020-01-30'
-          description:
+          description: Funded by an SNSF Doc.Mobility fellowship.
 
         - title: 'Research visit'
           company: Fox School of Business - Temple University
           company_logo: temple
           date_start: '2019-01-01'
           date_end: '2019-05-30'
-          description:
+          description: Funded by an SNSF Doc.Mobility fellowship.
   
-        - title: Research Group Leader, Postdoctoral Fellow and PhD
+        - title: PhD Programme in Management (Business Innovation)
           company: Prof. Dr. Jan Marco Leimeister, Institute of Information Systems, University of St. Gallen 
           company_url: ''
           company_logo: hsg
-          date_start: '2016-06-01'
-          date_end: '2023-09-30'
+          date_start: '2016-07-01'
+          date_end: '2020-04-30'
           description:     
 
         - title: Senior Systems Engineer
@@ -234,30 +242,62 @@ sections:
           description: ''
           organization: University of St.Gallen
           url: ''
+        - title: 'Prompt Engineering: Innovation through Generative AI (M.Sc. Digital Business Administration)'
+          date_start: '2026-01-01'
+          description: Teaching Award of the Burgergemeinde Bern 2026, first place, with Thiemo Wambsganss
+          organization: Bern University of Applied Sciences
+          url: 'https://www.bfh.ch/en/news/news/2026/teaching-award-citizens-commune-bern-2026/'
+        - title: Agentic AI (Contextual Studies)
+          date_start: '2026-01-01'
+          description: ''
+          organization: University of St.Gallen
+          url: ''
 
 
       
       
-#  - block: accomplishments
-#    content:
-      # Note: `&shy;` is used to add a 'soft' hyphen in a long heading.
-#      title: 'Accomplish&shy;ments'
-#      subtitle:
-      # Date format: https://wowchemy.com/docs/customization/#date-format
-#      date_format: Jan 2006
-      # Accomplishments.
-      #   Add/remove as many `item` blocks below as you like.
-      #   `title`, `organization`, and `date_start` are the required parameters.
-      #   Leave other parameters empty if not required.
-      #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
-#      items:
-#        - title: Neural Networks and Deep Learning
-#          date_start: '2021-01-25'
-#          description: ''
-#          organization: Coursera
-#          url: ''
-#    design:
-#      columns: '2'
+  - block: accomplishments
+    id: awards
+    content:
+      title: 'Awards'
+      subtitle:
+      date_format: '2006'
+      items:
+        - title: HSG Impact Award 2026
+          date_start: '2026-05-01'
+          description: For the Innosuisse flagship SCESC, with Andreas Janson, Bernadette Dilger, Ivo Blohm and Jan Marco Leimeister
+          organization: University of St.Gallen
+          url: 'https://iwi.unisg.ch/en/newsuebersicht/news-detail/news/iwi-gewinnt-den-hsg-impact-award/'
+        - title: Teaching Award of the Burgergemeinde Bern 2026, first place
+          date_start: '2026-07-01'
+          description: 'With Thiemo Wambsganss, for the module Prompt Engineering: Innovation through Generative AI'
+          organization: Bern University of Applied Sciences
+          url: 'https://www.bfh.ch/en/news/news/2026/teaching-award-citizens-commune-bern-2026/'
+        - title: Most Innovative Paper Award
+          date_start: '2021-03-01'
+          description: 'For the paper "Is more always better? Simulating Feedback Exchange in Organizations"'
+          organization: International Conference on Wirtschaftsinformatik (WI)
+          url: ''
+        - title: Best Associate Editor in Track
+          date_start: '2021-12-01'
+          description: ''
+          organization: International Conference on Information Systems (ICIS)
+          url: 'https://aisel.aisnet.org/icis2021/awards.html'
+        - title: SNSF Doc.Mobility Fellowship
+          date_start: '2019-01-01'
+          description: One-year research fellowship, Temple University and University of Cambridge
+          organization: Swiss National Science Foundation
+          url: ''
+        - title: Nomination, Best Paper Award
+          date_start: '2018-12-01'
+          description: ''
+          organization: International Conference on Information Systems (ICIS)
+          url: ''
+        - title: Nomination, Best Research-in-Progress Paper Award
+          date_start: '2017-06-01'
+          description: ''
+          organization: European Conference on Information Systems (ECIS)
+          url: ''
 
   - block: contact
     id: contact

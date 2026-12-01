@@ -1,6 +1,6 @@
 ---
 title: Swiss Circular Economy of Skills and Competences (SCESC)
-summary: Led a CHF 6 million Innosuisse Flagship project (2022-2025) uniting five Swiss universities to build a continuing education platform based on circular economy principles, enabling algorithm-driven matching of individual skill gaps with training opportunities.
+summary: Led an Innosuisse Flagship project with a total budget of about CHF 6.6 million (2022-2025) uniting five Swiss universities to build a continuing education platform based on circular economy principles, enabling algorithm-driven matching of individual skill gaps with training opportunities.
 tags:
   - Re- and Upskilling
 date: '2022-02-01'
@@ -36,4 +36,4 @@ The project established a blueprint for modernizing continuing education infrast
 
 ## Team and Funding
 
-The project was led by Prof. Dr. Roman Rietsche (overall project manager) and Dr. Andreas Janson, with Andreas Göldi, Alexander Meier, and Prof. Dr. Ivo Blohm (IWI-HSG), as well as Marco Strate and Prof. Dr. Bernadette Dilger (IWP-HSG) on the HSG side. Research partners included SFIVET (EHB), EPFL, UZH, and ZHAW. The implementation partner was X28 AG. The project was funded by Innosuisse as a Flagship project (CHF 6 million, February 2022 to December 2025).
+The project was led by Prof. Dr. Roman Rietsche (overall project manager) and Dr. Andreas Janson, with Andreas Göldi, Alexander Meier, and Prof. Dr. Ivo Blohm (IWI-HSG), as well as Marco Strate and Prof. Dr. Bernadette Dilger (IWP-HSG) on the HSG side. Research partners included SFIVET (EHB), EPFL, UZH, and ZHAW. The implementation partner was X28 AG. The project was funded by Innosuisse as a Flagship project (total budget of about CHF 6.6 million including in-kind contributions from the implementation partners, February 2022 to December 2025). In 2026 the project received the [HSG Impact Award](https://iwi.unisg.ch/en/newsuebersicht/news-detail/news/iwi-gewinnt-den-hsg-impact-award/), awarded to Andreas Janson, Roman Rietsche, Bernadette Dilger, Ivo Blohm and Jan Marco Leimeister.
