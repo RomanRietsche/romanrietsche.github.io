@@ -5,7 +5,7 @@ authors:
 - Roman Rietsche
 - Kevin Duss
 - Jan Martin Persch
-- Matthias Soellner
+- Matthias Söllner
 date: '2018-01-01'
 publishDate: '2025-01-21T14:54:44.114778Z'
 publication_types:

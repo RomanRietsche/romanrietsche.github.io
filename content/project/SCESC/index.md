@@ -36,4 +36,4 @@ The project established a blueprint for modernizing continuing education infrast
 
 ## Team and Funding
 
-The project was led by Prof. Dr. Roman Rietsche (overall project manager) and Dr. Andreas Janson, with Andreas Goldi, Alexander Meier, and Prof. Dr. Ivo Blohm (IWI-HSG), as well as Marco Strate and Prof. Dr. Bernadette Dilger (IWP-HSG) on the HSG side. Research partners included SFIVET (EHB), EPFL, UZH, and ZHAW. The implementation partner was X28 AG. The project was funded by Innosuisse as a Flagship project (CHF 6 million, February 2022 to December 2025).
+The project was led by Prof. Dr. Roman Rietsche (overall project manager) and Dr. Andreas Janson, with Andreas Göldi, Alexander Meier, and Prof. Dr. Ivo Blohm (IWI-HSG), as well as Marco Strate and Prof. Dr. Bernadette Dilger (IWP-HSG) on the HSG side. Research partners included SFIVET (EHB), EPFL, UZH, and ZHAW. The implementation partner was X28 AG. The project was funded by Innosuisse as a Flagship project (CHF 6 million, February 2022 to December 2025).

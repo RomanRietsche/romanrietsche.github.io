@@ -4,7 +4,7 @@ authors:
 - Roman Rietsche
 - Daniel Frei
 - Emanuel Stoeckli
-- Matthias Soellner
+- Matthias Söllner
 date: '2019-01-01'
 publishDate: '2025-01-21T14:54:44.126964Z'
 publication_types:

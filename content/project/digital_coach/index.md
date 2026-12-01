@@ -36,4 +36,4 @@ For practitioners designing AI coaching, tutoring, or customer support systems, 
 
 ## Team and Funding
 
-The digital coaching research was part of the SCESC Innosuisse Flagship project. It was led by Andreas Goldi (University of St. Gallen) and Prof. Dr. Roman Rietsche (BFH), investigating how AI-driven coaching systems can transparently support learners. The project was funded by Innosuisse as part of the SCESC Flagship (2022 to 2025).
+The digital coaching research was part of the SCESC Innosuisse Flagship project. It was led by Andreas Göldi (University of St. Gallen) and Prof. Dr. Roman Rietsche (BFH), investigating how AI-driven coaching systems can transparently support learners. The project was funded by Innosuisse as part of the SCESC Flagship (2022 to 2025).

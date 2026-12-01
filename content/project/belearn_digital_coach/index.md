@@ -37,4 +37,4 @@ For educators considering LLM-based tutoring, the results suggest that controlla
 
 ## Team and Funding
 
-The project was led by Prof. Dr. Roman Rietsche (BFH, Institute for Digital Technology Management), with collaborators Dr. Andrew Ellis (BFH Virtual Academy), Prof. Dr. Lyle Ungar (University of Pennsylvania), and Andreas Goldi (University of St. Gallen). Dr. Boris Mayer (University of Bern, Institute of Psychology) provided the course content and co-designed the exercise integration. The project was funded by BeLEARN (January to December 2025).
+The project was led by Prof. Dr. Roman Rietsche (BFH, Institute for Digital Technology Management), with collaborators Dr. Andrew Ellis (BFH Virtual Academy), Prof. Dr. Lyle Ungar (University of Pennsylvania), and Andreas Göldi (University of St. Gallen). Dr. Boris Mayer (University of Bern, Institute of Psychology) provided the course content and co-designed the exercise integration. The project was funded by BeLEARN (January to December 2025).
