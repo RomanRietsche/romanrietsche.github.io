@@ -8,7 +8,7 @@ authors:
 date: '2021-01-01'
 publishDate: '2025-01-21T14:54:43.996176Z'
 publication_types:
-- chapter
+- paper-conference
 publication: '*Proceedings of the 16th International Conference on Wirtschaftsinformatik
   (WI)*'
 abstract: 'More and more employees request feedback from their organizations to develop
@@ -25,7 +25,6 @@ tags:
 - Digital Feedback
 - feedback
 - Organization
-- Rietsche
 - Simulation
 projects:
 - SCESC

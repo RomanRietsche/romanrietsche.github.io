@@ -8,7 +8,7 @@ authors:
 date: '2021-01-01'
 publishDate: '2025-01-21T14:54:44.145186Z'
 publication_types:
-- chapter
+- paper-conference
 publication: '*Workshop on Information Technologies and Systems (WITS) in Conjunction
   with the 42nd International Conference on Information Systems (ICIS)*'
 projects:

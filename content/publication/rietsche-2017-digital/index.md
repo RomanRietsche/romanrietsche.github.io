@@ -8,7 +8,7 @@ authors:
 date: '2017-01-01'
 publishDate: '2025-01-21T14:54:44.095600Z'
 publication_types:
-- chapter
+- paper-conference
 publication: '*Proceedings of the European Conference on Information Systems (ECIS)*'
 abstract: "Over the last years, the number of students has constantly risen while\
   \ the number of lecturers remained steady. To the consequence are large-scale classes\
@@ -34,7 +34,6 @@ tags:
 - feedback
 - HIGHER education
 - large-scale class
-- Rietsche
 projects:
 - LOOM
 ---

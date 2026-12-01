@@ -7,7 +7,7 @@ authors:
 date: '2019-01-01'
 publishDate: '2025-01-21T14:54:44.120882Z'
 publication_types:
-- chapter
+- paper-conference
 publication: '*Hawaii International Conference on System Sciences (HICSS)*'
 projects:
 - LOOM

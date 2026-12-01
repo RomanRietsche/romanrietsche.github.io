@@ -11,7 +11,7 @@ date: '2024-01-01'
 publishDate: '2025-01-21T14:54:44.203611Z'
 publication_types:
 - paper-conference
-publication: '*Proceedings of the 56th Hawaii International Conference on System Sciences
+publication: '*Proceedings of the 57th Hawaii International Conference on System Sciences
   (HICSS) 2024*'
 abstract: The fast-paced acceleration of digitalization requires extensive re-&upskilling,
   impacting a significant proportion of jobs worldwide. Technology-mediated learning
@@ -27,8 +27,7 @@ abstract: The fast-paced acceleration of digitalization requires extensive re-&u
   undermining its feasibility. Information Systems researchers can use our taxonomy
   to develop theoretical models to study the effectiveness of personalized learning
   paths in intra-organizational re-&upskilling.
-tags:
-- skill_profile
+tags: []
 projects:
 - SCESC
 ---

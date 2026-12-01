@@ -9,7 +9,7 @@ authors:
 date: '2022-01-01'
 publishDate: '2025-01-21T14:54:44.170270Z'
 publication_types:
-- chapter
+- paper-conference
 publication: '*Proceedings of the 17th Workshop on Innovative Use of NLP for Building
   Educational Applications (BEA 2022)*'
 abstract: With the growth of online learning through MOOCs and other educational applications,

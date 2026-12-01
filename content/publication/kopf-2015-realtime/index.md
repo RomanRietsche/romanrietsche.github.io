@@ -9,8 +9,7 @@ authors:
 date: '2015-01-01'
 publishDate: '2025-01-21T14:54:44.055635Z'
 publication_types:
-- book
-publication: '*Association for the Advancement of Computing in Education (AACE)*'
-tags:
-- Feedback_all
+- paper-conference
+publication: '*Proceedings of EdMedia: World Conference on Educational Media and Technology*'
+tags: []
 ---

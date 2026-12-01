@@ -31,7 +31,6 @@ tags:
 - IT-based peer assessment
 - large-scale class
 - management education
-- Rietsche
 - Technology-Mediated Learning
 projects:
 - LOOM

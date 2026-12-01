@@ -8,9 +8,8 @@ authors:
 date: '2019-01-01'
 publishDate: '2025-01-21T14:54:44.126964Z'
 publication_types:
-- chapter
+- paper-conference
 publication: '*Proceedings of the 27th European Conference on Information Systems
   (ECIS)*'
-tags:
-- Rietsche
+tags: []
 ---

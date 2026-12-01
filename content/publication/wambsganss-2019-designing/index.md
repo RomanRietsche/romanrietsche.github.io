@@ -6,10 +6,9 @@ authors:
 date: '2019-01-01'
 publishDate: '2025-01-21T14:54:44.229451Z'
 publication_types:
-- chapter
+- paper-conference
 publication: '*International Conference on Information Systems (ICIS)*'
-tags:
-- Rietsche
+tags: []
 projects:
 - LOOM
 ---
