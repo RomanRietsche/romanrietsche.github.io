@@ -1,6 +1,6 @@
 ---
 title: Swiss Circular Economy of Skills and Competences (SCESC)
-summary: Led an Innosuisse Flagship project with a total budget of about CHF 6.6 million (2022-2025) uniting five Swiss universities to build a continuing education platform based on circular economy principles, enabling algorithm-driven matching of individual skill gaps with training opportunities.
+summary: Led an Innosuisse Flagship project with a total budget of about CHF 6.6 million (2022-2025) uniting five Swiss higher education institutions to build a continuing education platform based on circular economy principles, enabling algorithm-driven matching of individual skill gaps with training opportunities.
 tags:
   - Re- and Upskilling
 date: '2022-02-01'
@@ -24,7 +24,7 @@ The Swiss vocational education system traditionally organized continuing educati
 
 ## Approach and Methods
 
-Five Swiss universities (SFIVET, EPFL, UZH, ZHAW, and HSG) collaborated on the Innosuisse Flagship project from February 2022 to December 2025 to develop a continuing education platform based on circular economy principles. The platform was built on top of X28, an existing Swiss company that connected training demand and supply through algorithmic matching. The research consortium contributed several innovations: algorithm-based scanning of job announcements, job profiles, course catalogs, and CVs to identify skill patterns; individual competence portfolios that captured both formal credentials and informally acquired skills through open badge systems; a recommendation engine that matched identified skill gaps with specific training offerings; and a personalized digital motivation coach that supported learners through the training process with dialogue-based guidance, gamification elements, and real-time progress tracking.
+Five Swiss higher education institutions (EHB, EPFL, UZH, ZHAW, and HSG with its institutes IWI and IWP) collaborated on the Innosuisse Flagship project from February 2022 to December 2025 to develop a continuing education platform based on circular economy principles. The platform was built on top of X28, an existing Swiss company that connected training demand and supply through algorithmic matching. The research consortium contributed several innovations: algorithm-based scanning of job announcements, job profiles, course catalogs, and CVs to identify skill patterns; individual competence portfolios that captured both formal credentials and informally acquired skills through open badge systems; a recommendation engine that matched identified skill gaps with specific training offerings; and a personalized digital motivation coach that supported learners through the training process with dialogue-based guidance, gamification elements, and real-time progress tracking.
 
 ## Key Findings
 

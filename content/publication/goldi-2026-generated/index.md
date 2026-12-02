@@ -11,4 +11,6 @@ publication_types:
 - article-journal
 publication: '*International Journal of Human–Computer Interaction*'
 doi: 10.1080/10447318.2026.2664697
+projects:
+- digital_coach
 ---

@@ -139,7 +139,7 @@ sections:
   - block: portfolio
     id: talks
     content:
-      title: Talks & Events
+      title: Talks & Workshops
       filters:
         folders:
           - talk
@@ -222,7 +222,7 @@ sections:
           description: ''
           organization: Bern University of Applied Sciences
           url: ''
-        - title: Engineering the Companies Digital Core (M.Sc. Computer Science)
+        - title: Engineering the Company's Digital Core (M.Sc. Computer Science)
           date_start: '2024-02-01'
           description: ''
           organization: University of St.Gallen
@@ -243,12 +243,12 @@ sections:
           organization: University of St.Gallen
           url: ''
         - title: 'Prompt Engineering: Innovation through Generative AI (M.Sc. Digital Business Administration)'
-          date_start: '2026-01-01'
+          date_start: '2024-09-01'
           description: Teaching Award of the Burgergemeinde Bern 2026, first place, with Thiemo Wambsganss
           organization: Bern University of Applied Sciences
           url: 'https://www.bfh.ch/en/news/news/2026/teaching-award-citizens-commune-bern-2026/'
         - title: Agentic AI (Contextual Studies)
-          date_start: '2026-01-01'
+          date_start: '2026-09-01'
           description: ''
           organization: University of St.Gallen
           url: ''
